@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444796829850",
+    "project_id": "device-streaming-67eeb688",
+    "storage_bucket": "device-streaming-67eeb688.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444796829850:android:f21487951bd0bfbcb6df23",
+        "android_client_info": {
+          "package_name": "com.example.pulseflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6L5p8wwLGUHrGx_5fMNAYsHk19gmfNNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,168 @@
+{
+  "tracks": [
+    {
+      "title": "Gimme the Loot",
+      "artist": "Big Baby Tape",
+      "genre": "Rap",
+      "playCount": 1500,
+      "albumName": "Dragonborn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273105747e92323e031070e3f01",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "duration": "2:15"
+    },
+    {
+      "title": "911",
+      "artist": "Big Baby Tape",
+      "genre": "Rap",
+      "playCount": 1200,
+      "albumName": "Dragonborn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273105747e92323e031070e3f01",
+      "audioUrl": "",
+      "duration": "2:35"
+    },
+    {
+      "title": "Dragonborn",
+      "artist": "Big Baby Tape",
+      "genre": "Rap",
+      "playCount": 1100,
+      "albumName": "Dragonborn",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273105747e92323e031070e3f01",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "duration": "3:10"
+    },
+    {
+      "title": "Bandana",
+      "artist": "Big Baby Tape",
+      "genre": "Rap",
+      "playCount": 2500,
+      "albumName": "Bandana I",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b76239105494d49018c1d50c",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "duration": "2:20"
+    },
+    {
+      "title": "Million",
+      "artist": "Big Baby Tape",
+      "genre": "Rap",
+      "playCount": 2100,
+      "albumName": "Bandana I",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273b76239105494d49018c1d50c",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "duration": "3:01"
+    },
+    {
+      "title": "Vane",
+      "artist": "Platina",
+      "genre": "Rap",
+      "playCount": 1800,
+      "albumName": "SST",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273881452a38260667e4e138883",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+      "duration": "2:30"
+    },
+    {
+      "title": "Baby",
+      "artist": "Platina",
+      "genre": "Rap",
+      "playCount": 1500,
+      "albumName": "SST",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273881452a38260667e4e138883",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+      "duration": "2:10"
+    },
+    {
+      "title": "Monëy so big",
+      "artist": "Yeat",
+      "genre": "Hip-Hop",
+      "playCount": 3500,
+      "albumName": "Up 2 Më",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27376c6978500201d4a96b3a28c",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+      "duration": "2:40"
+    },
+    {
+      "title": "Out thë way",
+      "artist": "Yeat",
+      "genre": "Hip-Hop",
+      "playCount": 3200,
+      "albumName": "Lyfë",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27339796030999557a62758f8b5",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+      "duration": "2:30"
+    },
+    {
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "genre": "Pop",
+      "playCount": 5000,
+      "albumName": "After Hours",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27388a3854897087612f008f511",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+      "duration": "3:20"
+    },
+    {
+      "title": "SICKO MODE",
+      "artist": "Travis Scott",
+      "genre": "Rap",
+      "playCount": 4500,
+      "albumName": "ASTROWORLD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273072461122964e7c7a52ca1b9",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
+      "duration": "5:12"
+    },
+    {
+      "title": "God's Plan",
+      "artist": "Drake",
+      "genre": "Hip-Hop",
+      "playCount": 4800,
+      "albumName": "Scorpion",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f90162540d6675560931558c",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
+      "duration": "3:18"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Big Baby Tape",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb105747e92323e031070e3f01",
+      "bio": "Егор Ракитин, лидер объединения Benzo Gang.",
+      "genre": "Rap",
+      "monthlyListeners": "5.2M"
+    },
+    {
+      "name": "Platina",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb881452a38260667e4e138883",
+      "bio": "Роберт Плаудис, один из самых самобытных артистов сцены.",
+      "genre": "Rap",
+      "monthlyListeners": "2.8M"
+    },
+    {
+      "name": "Yeat",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb76c6978500201d4a96b3a28c",
+      "bio": "Ноа Оливер Смит, известен своим уникальным звуком и сленгом.",
+      "genre": "Hip-Hop",
+      "monthlyListeners": "15.4M"
+    },
+    {
+      "name": "The Weeknd",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb88a3854897087612f008f511",
+      "bio": "Канадский певец, один из самых популярных артистов мира.",
+      "genre": "Pop",
+      "monthlyListeners": "110M"
+    },
+    {
+      "name": "Travis Scott",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb072461122964e7c7a52ca1b9",
+      "bio": "Американский рэпер и продюсер из Хьюстона.",
+      "genre": "Rap",
+      "monthlyListeners": "65M"
+    },
+    {
+      "name": "Drake",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf90162540d6675560931558c",
+      "bio": "Канадский рэпер, автор песен и актер.",
+      "genre": "Hip-Hop",
+      "monthlyListeners": "82M"
+    }
+  ]
+}
